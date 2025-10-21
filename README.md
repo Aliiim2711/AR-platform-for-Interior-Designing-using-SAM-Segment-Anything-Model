@@ -36,3 +36,4 @@ The Visionary AR platform is tailored for interior designers, real estate agents
 Clone this repository to your local machine using the following command:
 ```bash
 git clone https://github.com/your-username/visionary-ar-design-platform.git
+# AR-platform-for-Interior-Designing-using-SAM-Segment-Anything-Model
